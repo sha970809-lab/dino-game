@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>공룡 근성장 게임</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="gameWrap">
+    <div id="topBar">
+      <div id="scoreText">근육량: 50 / 100</div>
+      <div id="gauge">
+        <div id="gaugeFill"></div>
+      </div>
+    </div>
+
+    <div id="gameArea">
+      <div id="dino">🦖</div>
+
+      <div id="guide">
+        ← → 방향키로 이동 | 초콜릿만 먹기!
+      </div>
+
+      <div id="message">
+        <h1>공룡 근성장 게임</h1>
+        <p>
+          🍫 초콜릿을 먹으면 커지고<br>
+          🍎🥚🍠🍬 다른 걸 먹으면 작아져요!<br>
+          근육량 100이면 승리, 0이면 게임오버!
+        </p>
+        <button onclick="startGame()">게임 시작</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
